@@ -1,47 +1,40 @@
-# Hi, I'm David Fu 👋
+# David Fu
 
-Computer Engineering student at **NYU Tandon School of Engineering** (Class of 2029), based in Brooklyn, NY.
+Computer Engineering @ NYU Tandon · Class of 2029
 
-I build things at the intersection of software, hardware, and competitive problem-solving — from Discord bots and topology optimization tools to custom PC builds and robotics instruction.
+I build software around measurable real-world problems, from 3D training and performance analytics to numerical optimization and interactive tools.
 
----
+[Portfolio](https://codestdoufu.github.io) · [LinkedIn](https://www.linkedin.com/in/david-fu1/)
 
-## 🏆 Highlights
+## Currently building — AimCoach
 
-- 🥇 **USACO Platinum** — near-perfect score (2023)
-- 📐 **AIME Qualifier** — 2024
-- 🤖 **Robotics Instructor** @ Magikid Robotics Lab — taught Python, VEX & Scratch to kids
-- 🔐 **Cybersecurity** — national competition semi-finalist (2023), Ubuntu/Linux scripting
+**An angular-first FPS aim trainer and performance analysis platform.**
 
----
+[Try the web app](https://aimcoach.lovable.app/) · [Explore the demo](https://aimcoach.lovable.app/analyze) · [Windows alpha & release notes](https://github.com/codestdoufu/aimcoach-desktop-downloads)
 
-## 🛠 Skills & Tools
+AimCoach connects a native Godot training application to a browser-based analytics studio. Players can train in 3D, export a session locally, replay their camera movement, compare attempts, and review angular performance metrics.
 
-**Languages:** Python · Java · C · C++ · C# · SQL · HTML  
-**Areas:** Game Dev (Unity) · Linux & Cybersecurity · PC Building · Robotics  
-**Languages spoken:** English · Mandarin (fluent)
+- **Desktop:** angular acquisition, target switching and tracking, with local recordings.
+- **Web:** typed session parsing, trajectory replay, deterministic analysis, comparison and report export.
+- **Engineering:** privacy-first data handling, automated regression tests, and evidence validation for an experimental AI coaching system.
 
----
+Built with Godot, TypeScript, React, TanStack Start and Cloudflare Workers. The Windows alpha and local web analysis are available today; hosted AI coaching is still in development.
 
-## 📌 Featured Projects
+## Selected projects
 
-### [Creeper](https://github.com/codestdoufu/Creeper)
-A feature-rich Discord bot built in Python — includes economy system, leveling, moderation, and custom commands.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [HACK3D — SIMP Topology Optimizer](https://github.com/codestdoufu/Hack3D-SIMP-Topology-Optimization) | 3D structural optimization, finite-element analysis and density-field watermarking for the NYU VIP digital manufacturing security project. | Python, NumPy, Flask, React |
+| [InterviewIQ](https://github.com/codestdoufu/interviewiq) | Mock interview practice with role-specific questions, answer feedback and a performance report. Built for the Codex Creator Challenge. | React, OpenAI API |
+| [Creeper](https://github.com/codestdoufu/Creeper) | An earlier Python Discord bot project with moderation, economy and interactive commands. | Python, discord.py |
+| [Personal portfolio](https://github.com/codestdoufu/codestdoufu.github.io) | My projects and engineering background. | HTML, CSS, JavaScript |
 
-### [SIMP Topology Optimization](https://github.com/codestdoufu/Hack3D-SIMP-Topology-Optimization)
-Python implementation of the SIMP (Solid Isotropic Material with Penalization) method for 3D topology optimization — built during a hackathon.
+## Background
 
-### [Personal Website](https://codestdoufu.github.io)
-My portfolio site hosted on GitHub Pages.
+- **NYU Tandon School of Engineering** — Computer Engineering
+- **USACO Platinum** (2023) · **AIME qualifier** (2024)
+- Robotics instruction in Python, VEX and Scratch
+- Interests: software systems, numerical computing, 3D applications, and applied AI
 
----
+**Tools:** TypeScript / JavaScript · Python · C / C++ · Java · C# · React · Godot · Linux · Git
 
-## 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-David_Fu-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-fu1/)
-[![GitHub](https://img.shields.io/badge/GitHub-codestdoufu-181717?style=flat&logo=github)](https://github.com/codestdoufu)
-[![Email](https://img.shields.io/badge/Email-david328150@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:david328150@gmail.com)
-
----
-
-*Always open to collaborating on interesting projects or competitive programming challenges.*
